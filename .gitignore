@@ -1,0 +1,30 @@
+
+# Archivos de datos originales y procesados
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.zip
+
+# Bases de datos y respaldos
+*.bak
+*.mdf
+*.ldf
+
+# Power BI
+*.pbix
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
