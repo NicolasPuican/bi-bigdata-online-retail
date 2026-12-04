@@ -1,3 +1,4 @@
+
 # BI + Big Data para el análisis de cancelaciones – Online Retail II
 
 **Curso:** Base de Datos Avanzadas y Big Data (BASAV)  
@@ -58,20 +59,39 @@ bi-bigdata-online-retail/
 │   └── Spark_OnlineRetail.ipynb
 │
 ├── LICENSE
+├── .gitignore
 └── README.md
 ```
 
-## 6. Componentes de la solución
+## 6. Requisitos y entorno de ejecución
 
-### 6.1. Business Intelligence
+| Tecnología | Versión / Entorno |
+|---|---|
+| SQL Server | 2025 RTM (17.0.1000.7), Developer Edition (64-bit) |
+| SQL Server Management Studio (SSMS) | 22.10.2+224.12217.157 |
+| Power BI Desktop | 2.160.1151.0 (64-bit), noviembre de 2026 |
+| Python | 3.13.18 |
+| Apache Spark / PySpark | 4.0.5 |
+| Google Colab | 2 núcleos y 13.6 GB de RAM |
+
+## 7. Recursos complementarios
+
+- **Dashboard Power BI:** archivo PBIX entregado mediante Google Drive.
+- **Evidencias del proyecto:** documento con capturas de los procesos, resultados y visualizaciones.
+
+Los archivos complementarios se comparten mediante enlaces de acceso autorizados para fines académicos.
+
+## 8. Componentes de la solución
+
+### 8.1. Business Intelligence
 
 Se implementa un almacén de datos dimensional en SQL Server, acompañado de procesos de carga y transformación. Posteriormente, se utiliza Power BI para construir indicadores y dashboards orientados al análisis de las cancelaciones.
 
-### 6.2. Big Data
+### 8.2. Big Data
 
 Se utiliza Apache Spark mediante PySpark en Google Colab para procesar y analizar los datos. Asimismo, se emplea el formato Parquet para el almacenamiento de información procesada.
 
-## 7. Estado de los experimentos
+## 9. Estado de los experimentos
 
 | Experimento | Estado |
 |---|---|
@@ -83,7 +103,7 @@ Se utiliza Apache Spark mediante PySpark en Google Colab para procesar y analiza
 
 Los resultados y las conclusiones experimentales se incorporarán en la documentación final del proyecto.
 
-## 8. Fuente de datos
+## 10. Fuente de datos
 
 Chen, D. (2012). **Online Retail II**. UCI Machine Learning Repository.
 
@@ -91,13 +111,13 @@ https://doi.org/10.24432/C5CG6D
 
 El conjunto de datos se utiliza con fines académicos y de investigación. Los archivos originales de datos no se incluyen en este repositorio.
 
-## 9. Integrantes
+## 11. Integrantes
 
 - Martinez Rios, Otto Morgan
 - Martinez Mayhuasca, Alexander
 - Puican Carrion, Josué Nicolás
 - Yauri Cruz, Sebastian Alejandro
 
-## 10. Licencia
+## 12. Licencia
 
 El código fuente de este repositorio se distribuye bajo la licencia MIT. Consulta el archivo `LICENSE` para conocer sus condiciones.
